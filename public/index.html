@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FF BD ARENA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <h1>FF BD ARENA</h1>
+      <button id="langToggle" class="btn">বাংলা</button>
+    </header>
+
+    <main>
+      <section class="hero card">
+        <p class="badge" data-i18n="badge">🔥 Esports Tournament + Top-Up</p>
+        <h2 data-i18n="title">Compete. Top-Up. Dominate.</h2>
+        <p data-i18n="subtitle">
+          Bangladesh's complete Free Fire platform for tournaments, UID top-up, and admin-managed results.
+        </p>
+        <div class="cta-row">
+          <a href="#tournaments" class="btn" data-i18n="joinNow">Join Tournament</a>
+          <a href="#topup" class="btn btn-outline" data-i18n="topupNow">Top-Up Now</a>
+        </div>
+      </section>
+
+      <section id="tournaments" class="card">
+        <h3 data-i18n="tournaments">Live Tournaments</h3>
+        <div class="grid">
+          <article class="tile">
+            <h4>Friday Squad Clash</h4>
+            <p data-i18n="entryFee">Entry Fee: ৳100</p>
+            <p data-i18n="slots">Slots: 48/50</p>
+          </article>
+          <article class="tile">
+            <h4>Sunday Booyah Cup</h4>
+            <p data-i18n="entryFee2">Entry Fee: ৳150</p>
+            <p data-i18n="slots2">Slots: 32/50</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="topup" class="card">
+        <h3 data-i18n="topup">Diamond Top-Up</h3>
+        <p data-i18n="topupDesc">Select package, pay via bKash/Nagad, and get fast UID delivery confirmation.</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
